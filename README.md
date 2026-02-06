@@ -1,2 +1,2 @@
 # Databricks_GenAI
-GEN AI Projects on databricsk
+GEN AI Projects on databricks
